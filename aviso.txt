@@ -1,0 +1,8 @@
+version=3.1
+archivo=trixilab_3.1.bin
+tamano=5483536
+sha256=d3c7e66ab979b38f12388e8c75a0080bd25306ff5db5356237d4ab0fc5162fb7
+fecha=2026-12-30
+novedad=Las versiones nuevas se descargan de GitHub y el paquete viaja cifrado.
+novedad=Se actualiza solo la próxima vez que abras SolidWorks, y si una versión falla vuelve a la anterior.
+firma=h2WgVlSPPFfIflBnnKpRGV/4VdoewCeoTN7AOdQWnR3j38k+4hVxTnyNolb92u3m2cfsVI5SXqbd6yYnBcRNfyGmzqzdgiPOTWv4hVOfL6+B+20Yvx0PvaIrNDgnSiorYNlg09vJNK+FWjdum5T1xOszTrmTmAIxAHZ3XPqsXK/AGiS8kN3eqvj558qox30FV82lSUt3IUD9S53mBI7p0gJIPVIz57zHSr/YzQFbL1ANon9ZlK1plyIBPtDvYDjWjVXjGuq+LPn/ibxjaKyzAjijxmaWRzg/oz22Hg7Ik2Vw1BTLuug3/65TKHecqDslmkyeYCnYu7Xc/1yMWn8I2F5ESMWkrvTEFaDJ8nIm5mJVP6xhh9UKnkD99Qn4JG9HAb/02bFgRsPJh8r8JiWtDMk05IkvKigfnuGvd6CFYMHeMgD5TQo/8eTwWjqEbZV3uGQT2R+WjWN64h9ejTS/ytiyI22jODsb2SMSrlYbUSYb00TjdbBe/BGgj/308TJF
