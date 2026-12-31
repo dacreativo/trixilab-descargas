@@ -1,8 +1,9 @@
-version=3.1
-archivo=trixilab_3.1.bin
-tamano=5483536
-sha256=d3c7e66ab979b38f12388e8c75a0080bd25306ff5db5356237d4ab0fc5162fb7
+version=3.5
+archivo=trixilab_3.5.bin
+tamano=5494496
+sha256=353d925b492f9a5ef898e74b62a71157dd310fe4612956cfc8f245073eb8a441
 fecha=2026-12-30
-novedad=Las versiones nuevas se descargan de GitHub y el paquete viaja cifrado.
-novedad=Se actualiza solo la próxima vez que abras SolidWorks, y si una versión falla vuelve a la anterior.
-firma=h2WgVlSPPFfIflBnnKpRGV/4VdoewCeoTN7AOdQWnR3j38k+4hVxTnyNolb92u3m2cfsVI5SXqbd6yYnBcRNfyGmzqzdgiPOTWv4hVOfL6+B+20Yvx0PvaIrNDgnSiorYNlg09vJNK+FWjdum5T1xOszTrmTmAIxAHZ3XPqsXK/AGiS8kN3eqvj558qox30FV82lSUt3IUD9S53mBI7p0gJIPVIz57zHSr/YzQFbL1ANon9ZlK1plyIBPtDvYDjWjVXjGuq+LPn/ibxjaKyzAjijxmaWRzg/oz22Hg7Ik2Vw1BTLuug3/65TKHecqDslmkyeYCnYu7Xc/1yMWn8I2F5ESMWkrvTEFaDJ8nIm5mJVP6xhh9UKnkD99Qn4JG9HAb/02bFgRsPJh8r8JiWtDMk05IkvKigfnuGvd6CFYMHeMgD5TQo/8eTwWjqEbZV3uGQT2R+WjWN64h9ejTS/ytiyI22jODsb2SMSrlYbUSYb00TjdbBe/BGgj/308TJF
+novedad=Botón nuevo Numerar hojas: les pone 1, 2, 3… en el orden de las pestañas y te muestra cómo quedan antes de cambiarlas.
+novedad=Cambiar una cantidad en el plano es casi inmediato: antes, en un plano de 25 hojas, tardaba unos 19 segundos.
+novedad=Panel más compacto: las herramientas van agrupadas en Hoja, Tablas, Cotas y Enviar, y la tabla tiene el doble de espacio. Lo que se usa poco está en Más.
+firma=i7gpsEoGYD6ZJcH9kl4+tDAz0HL45FO74+/LYm+KqheS6PkgWXc/IJ0n79odx7YiacgDyDwOsJfJDw63vSRGNoUyXb7u5lMrM4L3Qj9CHiMEL3jAbytmYrMS9ddpFYHfMs8wmyBl80Hco5276K+0+enpU7C4DIv0Hyf7qSWRxoyo1f85z0l+x7OOYl1AFgzy10CsoHWKWqc+iZpfHgLhuYeB71hJhlGA3jBRjXoPc51X/sDojvGYWx35YHR4P5T5SkFabaQaORVKcnGIst5lKbiEX4ZGufro9dxjcQLTHOYVKyUO+5cGTpiGLRL4lNjOnvz/VyQJn0nlj1pw1MCT31jBRny9Slzw8spqGwRMn3FeSEXBvWHmJxcm6L3XB94zjfMisFQn7aWYEDr59693UH7EXPLPNkU9IpmOIg2qvawfWmbGwRQn/+SRqMeoc2yWUp87uYovUvLOdIbYF7dWnJGFJOcSjBEj+wX/+AssIXzmH8cb9oMJ2oY3jzrsZZtY
